@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+motor
+pymongo
+pydantic[email]
+python-dotenv
+passlib[bcrypt]
+pyjwt
+python-multipart
+httpx
